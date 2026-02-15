@@ -26,14 +26,14 @@ body {
 }
 
 @keyframes marquee {
-  from {
-    background-position-x: 0px;
+  0% {
+    transform: translateX(0);
   }
-  to {
-    background-position-x: -1080px;
+  100% {
+    transform: translateX(-50%);
   }
 }
 
-.moving-bg {
-  animation: marquee 60s linear infinite;
+@utility animate-marquee {
+  animation: marquee 20s linear infinite;
 }
